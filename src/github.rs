@@ -57,7 +57,7 @@ pub fn fetch_contributions(username: Option<&str>, year: i32) -> Result<GraphQLR
             "api",
             "graphql",
             "--cache",
-            "0",
+            "1m",
             "-f",
             &format!("query={query}"),
         ])
